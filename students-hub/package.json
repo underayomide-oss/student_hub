@@ -1,0 +1,15 @@
+{
+  "name": "students-hub",
+  "version": "0.1.0",
+  "description": "Students Hub: student management and academic productivity platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Students Hub</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="side" aria-label="Primary">
+    <a class="logo" href="/dashboard.html"><b>S</b>Students Hub</a>
+    <a class="active" href="/dashboard.html" aria-current="page">Dashboard</a>
+    <span class="soon-link">My Courses <small>Soon</small></span>
+    <span class="soon-link">Assignments <small>Soon</small></span>
+    <span class="soon-link">Notes <small>Soon</small></span>
+    <span class="soon-link">Timetable <small>Soon</small></span>
+    <span class="soon-link">Payments <small>Soon</small></span>
+    <span class="soon-link">Notifications <small>Soon</small></span>
+    <span class="soon-link">Settings <small>Soon</small></span>
+  </nav>
+  <div class="content">
+    <header class="top">
+      <span class="muted" id="today"></span>
+      <div class="who"><span class="av" id="avatar" aria-hidden="true"></span><span id="who"></span><button class="btn2" id="logout" type="button">Log out</button></div>
+    </header>
+    <main class="page">
+      <div id="error" class="alert error" role="alert" hidden></div>
+      <div><p class="muted" id="subtitle">Loading your dashboard</p><h1 id="greeting">Welcome</h1></div>
+      <section class="stats" id="stats" aria-label="Academic overview"></section>
+      <div class="row2">
+        <section class="card" style="flex:2 1 560px;min-width:0"><h2>Weekly schedule</h2><div class="week" id="week"></div></section>
+        <aside class="card" style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px">
+          <h2 id="pname"></h2><p class="muted" id="pmeta"></p>
+          <div><div style="display:flex;justify-content:space-between"><span class="muted">Average course progress</span><span class="muted" id="ppct"></span></div><div class="pb"><i id="pbar" style="width:0"></i></div></div>
+        </aside>
+      </div>
+      <div class="three">
+        <section class="card"><h2>Upcoming deadlines</h2><ul class="list" id="deadlines"></ul></section>
+        <section class="card"><h2>Course overview</h2><ul class="list" id="courses"></ul></section>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/js/api.js"></script>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

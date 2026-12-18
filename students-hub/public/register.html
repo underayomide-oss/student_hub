@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account · Students Hub</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div class="auth">
+  <aside>
+    <a class="logo" href="/"><b>S</b>Students Hub</a>
+    <div><h2>Everything you need for your academic life, in one place.</h2><p style="margin-top:16px">Use your institution details so your courses and timetable can be set up.</p></div>
+    <p class="muted" style="color:#b7c6e8">Students Hub</p>
+  </aside>
+  <main>
+    <form class="card" data-auth="register" data-action="/api/register" novalidate>
+      <div><h1>Create your account</h1><p class="muted" style="margin-top:4px">It takes about a minute.</p></div>
+      <div id="alert" class="alert error" role="alert" hidden></div>
+      <div class="grid2">
+        <div><label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required><p class="field-error" id="err-fullName"></p></div>
+        <div><label for="studentId">Student ID</label><input id="studentId" name="studentId" required><p class="field-error" id="err-studentId"></p></div>
+        <div><label for="institution">Institution</label><input id="institution" name="institution" required><p class="field-error" id="err-institution"></p></div>
+        <div><label for="department">Department</label><input id="department" name="department" required><p class="field-error" id="err-department"></p></div>
+        <div><label for="level">Level</label><select id="level" name="level" required><option value="">Choose level</option><option>100</option><option>200</option><option>300</option><option>400</option><option>500</option></select><p class="field-error" id="err-level"></p></div>
+        <div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required><p class="field-error" id="err-email"></p></div>
+        <div><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" required><p class="field-error" id="err-password"></p></div>
+        <div><label for="confirm">Confirm password</label><input id="confirm" name="confirm" type="password" autocomplete="new-password" required><p class="field-error" id="err-confirm"></p></div>
+      </div>
+      <button class="btn" type="submit">Create account</button>
+      <p class="muted" style="text-align:center">Already registered? <a href="/login.html"><b>Log in</b></a></p>
+    </form>
+  </main>
+</div>
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>
